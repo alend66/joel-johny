@@ -203,10 +203,10 @@ export function HeroSection({ onOpenResume }: HeroSectionProps) {
         };
         const contained = getContainedBottomRect(box, imgEl.naturalWidth, imgEl.naturalHeight);
         return {
-          x: contained.x + contained.w * 0.5,
-          y: contained.y + contained.h * 0.28,
-          spanX: contained.w * 0.22,
-          spanY: contained.h * 0.06,
+          x: contained.x + contained.w * 0.55,
+          y: contained.y + contained.h * 0.31,
+          spanX: contained.w * 0.21,
+          spanY: contained.h * 0.055,
         };
       }
       const isPhone = w < 640;
