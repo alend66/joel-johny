@@ -270,7 +270,7 @@ export function AboutContactSection({
               (06) CONTACT
             </p>
 
-            <h2 className="font-display uppercase text-[clamp(2.05rem,8.7vw,7.4rem)] leading-[1.03] sm:leading-[0.93] tracking-[0.01em] select-none mb-7 sm:mb-10">
+            <h2 className="font-display uppercase text-[clamp(1.95rem,8.4vw,7.4rem)] leading-[1.03] sm:leading-[0.93] tracking-[0.01em] select-none mb-7 sm:mb-10">
               <span className="text-white block">READY TO BUILD</span>
               <span className="block">
                 <span className="text-white">YOUR </span>

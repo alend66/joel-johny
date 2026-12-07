@@ -128,9 +128,9 @@ export function AboutParticleBust() {
           draggable={false}
           style={{
             maskImage:
-              'radial-gradient(ellipse 48% 48% at 50% 48%, #000 50%, rgba(0,0,0,0.6) 76%, transparent 100%)',
+              'radial-gradient(ellipse 49% 49% at 50% 48%, #000 62%, rgba(0,0,0,0.7) 82%, transparent 100%)',
             WebkitMaskImage:
-              'radial-gradient(ellipse 48% 48% at 50% 48%, #000 50%, rgba(0,0,0,0.6) 76%, transparent 100%)',
+              'radial-gradient(ellipse 49% 49% at 50% 48%, #000 62%, rgba(0,0,0,0.7) 82%, transparent 100%)',
           }}
           className="w-full h-full object-contain brightness-[1.06] contrast-[1.08]"
         />

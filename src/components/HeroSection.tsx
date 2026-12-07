@@ -126,7 +126,7 @@ function HeroBaseLayer({ variant, displayWord, wordRef, imgRef, onImgLoad }: Her
               : 'Joel Johny — Editorial Software Developer Portrait'
           }
           draggable={false}
-          className="h-[56dvh] min-[390px]:h-[60dvh] sm:h-[76vh] md:h-[89vh] max-h-[850px] max-w-[92vw] sm:max-w-none w-auto object-contain object-bottom translate-x-0 md:translate-x-4 drop-shadow-[0_24px_50px_rgba(0,0,0,0.42)]"
+          className="h-[56dvh] min-[390px]:h-[60dvh] sm:h-[76vh] md:h-[89vh] max-h-[850px] max-w-[92vw] sm:max-w-none w-auto object-contain object-bottom -translate-x-2.5 sm:translate-x-0 md:translate-x-4 drop-shadow-[0_24px_50px_rgba(0,0,0,0.42)]"
         />
       </div>
     </div>

@@ -159,13 +159,13 @@ function StayDineMockup() {
         ))}
       </div>
 
-      <div className="relative z-10 rounded-xl bg-white/[0.03] border border-white/10 px-2.5 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between gap-1 font-mono-tech text-[8.5px] sm:text-[10px] tracking-[0.08em] sm:tracking-[0.16em] text-white/60">
+      <div className="relative z-10 rounded-xl bg-white/[0.03] border border-white/10 px-2.5 sm:px-4 py-2.5 sm:py-3 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-x-2 gap-y-1 font-mono-tech text-[8.5px] sm:text-[10px] tracking-[0.06em] sm:tracking-[0.16em] text-white/60">
         <span className="inline-flex items-center gap-1 text-[#ff7849] whitespace-nowrap">
-          <Code2 className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" /> DJANGO APP
+          <Code2 className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" /> DJANGO
         </span>
         <span className="text-white/25">→</span>
         <span className="inline-flex items-center gap-1 text-cyan-300 whitespace-nowrap">
-          <Database className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" /> MYSQL DB
+          <Database className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" /> MYSQL
         </span>
         <span className="text-white/25">→</span>
         <span className="inline-flex items-center gap-1 text-emerald-300 whitespace-nowrap">

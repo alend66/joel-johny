@@ -139,14 +139,18 @@ export function DevTerminalModal({ open, onClose, onOpenResume }: DevTerminalMod
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-[70] bg-black/80 backdrop-blur-md flex items-center justify-center p-4"
+          className="fixed inset-0 z-[70] bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-4"
+          style={{
+            paddingTop: 'max(0.75rem, env(safe-area-inset-top, 0px))',
+            paddingBottom: 'max(0.75rem, env(safe-area-inset-bottom, 0px))',
+          }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={onClose}
         >
           <motion.div
-            className="w-full max-w-[740px] rounded-2xl bg-[#090a12] border border-cyan-400/30 overflow-hidden font-mono-tech shadow-[0_32px_90px_rgba(0,0,0,0.85)]"
+            className="w-full max-w-[740px] max-h-[88dvh] flex flex-col rounded-2xl bg-[#090a12] border border-cyan-400/30 overflow-hidden font-mono-tech shadow-[0_32px_90px_rgba(0,0,0,0.85)]"
             initial={{ opacity: 0, y: 20, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.96 }}
@@ -180,7 +184,7 @@ export function DevTerminalModal({ open, onClose, onOpenResume }: DevTerminalMod
               ))}
             </div>
 
-            <div className="p-5 h-[320px] overflow-y-auto text-xs leading-relaxed space-y-3.5">
+            <div className="p-4 sm:p-5 flex-1 min-h-[220px] max-h-[340px] overflow-y-auto text-xs leading-relaxed space-y-3.5">
               {logs.map((entry) => (
                 <div key={entry.id}>
                   {entry.cmd && (
